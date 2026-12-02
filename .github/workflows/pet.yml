@@ -24,7 +24,7 @@ jobs:
           PET_TZ_OFFSET_MINUTES: "330"
           PET_WATCHED_REPOS: "github-pet,platewise-rag,blooddonation"
           PET_NAME: "manjeet"
-          PET_SPECIES: "slime"  # Change to bunny, cat, dog, frog, penguin, redpanda, or slime
+          PET_SPECIES: "redpanda"  # Change to bunny, cat, dog, frog, penguin, redpanda, or slime
           PET_CAT_NAME: "Typo"        # the cat awaits a name
           PET_CONTACT: ""
         run: bun generate.ts
