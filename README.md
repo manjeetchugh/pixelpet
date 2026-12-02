@@ -102,8 +102,9 @@ jobs:
       - name: Generate PixelPet
         uses: manjeetchugh/pixelpet@main
         with:
-          username: manjeetchugh
-          token: ${{ secrets.GITHUB_TOKEN }}
+          username: your-username
+          token: \${{ secrets.GITHUB_TOKEN }}
+          species: "redpanda" # bunny, cat, dog, frog, penguin, redpanda, or slime
           timezone-offset-minutes: "330"
           display-name: "Manjeet"
           pet-name: "Typo"
@@ -111,7 +112,7 @@ jobs:
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@://github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .
           git diff --cached --quiet || git commit -m "Update PixelPet"
           git push
